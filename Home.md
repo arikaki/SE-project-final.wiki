@@ -1,5 +1,5 @@
 Welcome to the KORA wiki!
 
-You can look at our Backend documentation here.
+You can look at our Backend API Documentation here.
 
-[1. Backend Documentation](https://github.com/arikaki/SE-project/wiki/Backend-Documentation)
+[1. API Documentation](https://github.com/arikaki/SE-project/wiki/API-DOCUMENTATION)
